@@ -1,0 +1,32 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #00a6f3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  .container {
+    background: rgb(0, 204, 255);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(173, 27, 27, 0.2);
+    text-align: center;
+  }
+  
+  input {
+    padding: 10px;
+    width: 200px;
+    margin-right: 10px;
+  }
+  
+  button {
+    padding: 10px 20px;
+    cursor: pointer;
+  }
+  
+  #endereco, #clima {
+    margin-top: 20px;
+  }
+  
